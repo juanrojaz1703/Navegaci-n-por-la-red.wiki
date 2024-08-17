@@ -7,12 +7,18 @@
 
 * Decisiones Clave:
 
-> Tipo de Red: ¿LAN o WAN? Analizaremos cuál es la mejor opción para este escenario.
-> Topología: Consideraremos topologías como estrella, bus o malla para conectar los dispositivos.
-> Servicios Esenciales: Hablaremos sobre DNS (Sistema de Nombres de Dominio) para traducir nombres de dominio a direcciones IP, y DHCP (Protocolo de Configuración Dinámica de Host) para asignar direcciones IP automáticamente.
-> Protocolos y Modelos: Exploraremos el papel de protocolos como TCP/IP y el modelo OSI en la comunicación de datos.
-> Topología: Consideraremos topologías como estrella, bus o malla para conectar los dispositivos.
-> Servicios Esenciales: Hablaremos sobre DNS (Sistema de Nombres de Dominio) para traducir nombres de dominio a direcciones IP, y DHCP (Protocolo de Configuración Dinámica de Host) para asignar direcciones IP automáticamente.
+> - Tipo de Red: ¿LAN o WAN? Analizaremos cuál es la mejor opción para este escenario.
+
+> - Topología: Consideraremos topologías como estrella, bus o malla para conectar los dispositivos.
+
+> - Servicios Esenciales: Hablaremos sobre DNS (Sistema de Nombres de Dominio) para traducir nombres de dominio a direcciones IP, y DHCP (Protocolo de Configuración Dinámica de Host) para asignar direcciones IP automáticamente.
+
+> - Protocolos y Modelos: Exploraremos el papel de protocolos como TCP/IP y el modelo OSI en la comunicación de datos.
+
+> - Topología: Consideraremos topologías como estrella, bus o malla para conectar los dispositivos.
+
+> - Servicios Esenciales: Hablaremos sobre DNS (Sistema de Nombres de Dominio) para traducir nombres de dominio a direcciones IP, y DHCP (Protocolo de Configuración Dinámica de Host) para asignar direcciones IP automáticamente.
+
 > Protocolos y Modelos: Exploraremos el papel de protocolos como TCP/IP y el modelo OSI en la comunicación de datos.
 
 
