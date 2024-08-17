@@ -19,7 +19,7 @@
 
 > - Servicios Esenciales: Hablaremos sobre DNS (Sistema de Nombres de Dominio) para traducir nombres de dominio a direcciones IP, y DHCP (Protocolo de Configuración Dinámica de Host) para asignar direcciones IP automáticamente.
 
-> Protocolos y Modelos: Exploraremos el papel de protocolos como TCP/IP y el modelo OSI en la comunicación de datos.
+> - Protocolos y Modelos: Exploraremos el papel de protocolos como TCP/IP y el modelo OSI en la comunicación de datos.
 
 
 
