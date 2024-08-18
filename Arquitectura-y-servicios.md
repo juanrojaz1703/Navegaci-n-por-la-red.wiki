@@ -13,6 +13,7 @@ Configuración de DHCP (Protocolo de Configuración Dinámica de Host)
 > > - Habilitar DHCP: En la sección “DHCP”, habilita el servicio DHCP.
 Configurar el Pool de Direcciones: Define el rango de direcciones IP que el DHCP puede asignar. Por ejemplo, puedes configurar el rango de 192.168.1.100 a 192.168.1.200.
 > > - Configurar la Puerta de Enlace y DNS: Especifica la dirección IP del router como la puerta de enlace predeterminada (por ejemplo, 192.168.1.1) y la dirección del servidor DNS.
+
 Importancia: El servicio DHCP simplifica la administración de la red al asignar automáticamente direcciones IP a los dispositivos. Esto asegura que cada dispositivo tenga una dirección IP única y válida, evitando conflictos y facilitando la conexión a la red. Además, permite una fácil expansión de la red, ya que los nuevos dispositivos se configuran automáticamente.
 
 Configuración de DNS (Sistema de Nombres de Dominio)
