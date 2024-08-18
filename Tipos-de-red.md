@@ -1,8 +1,8 @@
 1. Red de Área Local (LAN)
 
-* Dispositivo Utilizado: PC-PT (PC)
-* Función: Proporcionar una conexión directa y estable al router mediante un cable Ethernet.
-* Propósito: Asegurar una conexión de alta velocidad y baja latencia para actividades que requieren un ancho de banda constante, como el streaming de video en DisneyPlus.
+> - Dispositivo Utilizado: PC-PT (PC)
+> - Función: Proporcionar una conexión directa y estable al router mediante un cable Ethernet.
+> - Propósito: Asegurar una conexión de alta velocidad y baja latencia para actividades que requieren un ancho de banda constante, como el streaming de video en DisneyPlus.
 * Justificación:
 > > - Estabilidad y Velocidad: Las conexiones LAN por cable son menos susceptibles a interferencias y ofrecen velocidades más altas en comparación con las conexiones inalámbricas.
 > > - Uso Intensivo de Datos: Ideal para dispositivos que consumen grandes cantidades de datos, como PCs que se utilizan para streaming de alta definición o juegos en línea.
