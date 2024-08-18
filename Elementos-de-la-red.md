@@ -1,4 +1,4 @@
-## En esta sección, profundizaremos en los elementos clave de la red diseñada para la familia Pérez. Desde los dispositivos hasta las conexiones, exploraremos cómo se interconectan para proporcionar acceso a Internet y al sitio web de Disney+.
+En esta sección, profundizaremos en los elementos clave de la red diseñada para la familia Pérez. Desde los dispositivos hasta las conexiones, exploraremos cómo se interconectan para proporcionar acceso a Internet y al sitio web de Disney+.
 
 * Elementos de la red
 1.	PC (PC-PT):
