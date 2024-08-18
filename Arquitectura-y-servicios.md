@@ -20,10 +20,10 @@ Configuración de DNS (Sistema de Nombres de Dominio)
 
 > Configuración en CISCO Packet Tracer:
 
-> > Acceder al Router: Haz clic en el router (HomeRouter-PT-AC) y selecciona la pestaña “Config”.
+> > - Acceder al Router: Haz clic en el router (HomeRouter-PT-AC) y selecciona la pestaña “Config”.
 Configurar el Servidor DNS: En la sección “DNS”, habilita el servicio DNS.
-> > Añadir Entradas DNS: Añade una entrada para disneyplus.com con la dirección IP correspondiente (por ejemplo, 198.51.100.1).
-> > Importancia: El servicio DNS facilita la navegación por internet al permitir que los usuarios utilicen nombres de dominio fáciles de recordar en lugar de direcciones IP numéricas. Esto mejora la usabilidad y la experiencia del usuario, permitiendo un acceso rápido y sencillo a sitios web como DisneyPlus.
+> > - Añadir Entradas DNS: Añade una entrada para disneyplus.com con la dirección IP correspondiente (por ejemplo, 198.51.100.1).
+> > - Importancia: El servicio DNS facilita la navegación por internet al permitir que los usuarios utilicen nombres de dominio fáciles de recordar en lugar de direcciones IP numéricas. Esto mejora la usabilidad y la experiencia del usuario, permitiendo un acceso rápido y sencillo a sitios web como DisneyPlus.
 
 Otros Servicios Relevantes
 > Además de DHCP y DNS, otros servicios como NAT (Traducción de Direcciones de Red) y firewall son importantes para la seguridad y funcionalidad de la red. NAT permite que múltiples dispositivos en la red local compartan una única dirección IP pública, mejorando la seguridad y eficiencia del uso de direcciones IP. Los firewalls protegen la red de accesos no autorizados y ataques externos, asegurando que solo el tráfico autorizado pueda entrar o salir de la red.
@@ -34,7 +34,7 @@ Otros Servicios Relevantes
 Firewall: Configura reglas de firewall en el router para proteger la red de amenazas externas.
 > > > mportancia:
 
-> > > > NAT: Permite que múltiples dispositivos en la red local compartan una única dirección IP pública, mejorando la seguridad y eficiencia del uso de direcciones IP.
-> > > > Firewall: Protege la red de amenazas externas, asegurando que solo el tráfico autorizado pueda entrar o salir de la red.
+> > > > - NAT: Permite que múltiples dispositivos en la red local compartan una única dirección IP pública, mejorando la seguridad y eficiencia del uso de direcciones IP.
+> > > > - Firewall: Protege la red de amenazas externas, asegurando que solo el tráfico autorizado pueda entrar o salir de la red.
 
 La configuración adecuada de los servicios de DNS, DHCP y otros servicios relevantes en CISCO Packet Tracer es fundamental para asegurar una red eficiente y segura. Estos servicios facilitan la gestión de la red, mejoran la usabilidad y protegen la red de amenazas externas, asegurando que Fernando Pérez y su familia puedan navegar por DisneyPlus y otros servicios en línea sin problemas.
