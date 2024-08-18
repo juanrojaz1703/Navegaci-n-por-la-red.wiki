@@ -1,4 +1,4 @@
-# **Descripción del Proyecto **
+# # **Descripción del Proyecto **
 
 > Esta wiki dedicada al diseño de una solución que permita a Fernando Pérez y su familia acceder al sitio web de Disney+ desde sus hogares. En este proyecto, exploraremos los elementos clave de la red, las decisiones de diseño y los servicios necesarios para lograr una experiencia de navegación sin complicaciones.
 
