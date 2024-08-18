@@ -33,7 +33,7 @@ Otros Servicios Relevantes
 
 > > NAT: Configura NAT en el router para permitir que los dispositivos de la red local accedan a internet utilizando una única dirección IP pública.
 Firewall: Configura reglas de firewall en el router para proteger la red de amenazas externas.
-> > > mportancia:
+> > > Importancia:
 
 > > > > - NAT: Permite que múltiples dispositivos en la red local compartan una única dirección IP pública, mejorando la seguridad y eficiencia del uso de direcciones IP.
 > > > > - Firewall: Protege la red de amenazas externas, asegurando que solo el tráfico autorizado pueda entrar o salir de la red.
