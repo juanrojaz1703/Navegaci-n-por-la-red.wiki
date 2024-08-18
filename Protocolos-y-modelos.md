@@ -1,4 +1,4 @@
-TCP/IP: Protocolo de Comunicación Principal
+TCP/IP: 
 
 El Protocolo de Control de Transmisión/Protocolo de Internet (TCP/IP) es esencial para la comunicación en nuestra red. En el diseño de red que hemos creado, TCP/IP asegura que los datos se transmitan de manera eficiente y confiable entre los dispositivos de Fernando Pérez y el servidor de disneyplus.com.
 
@@ -7,7 +7,7 @@ El Protocolo de Control de Transmisión/Protocolo de Internet (TCP/IP) es esenci
 > - Capa de Internet: IP se encarga de enrutar los paquetes de datos a través de la red, desde los dispositivos de los usuarios hasta el servidor de disneyplus.com.
 > - Capa de Enlace de Datos: Esta capa maneja la comunicación entre los dispositivos locales y el router, asegurando que los datos se transmitan correctamente a través de la red local.
 
-Modelo OSI: Referencia para la Comunicación de Datos
+Modelo OSI:
 
 El Modelo de Interconexión de Sistemas Abiertos (OSI) e que ayuda a entender y diseñar redes de comunicación. Aunque no se implementa directamente, es útil para comprender cómo interactúan los diferentes componentes de la red.
 
